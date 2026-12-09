@@ -48,7 +48,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <style>
 .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,18px);position:relative}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto;line-height:1.05}
+.logo{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--ink);margin-right:auto;line-height:1.05}
 .logo img{width:44px;height:44px}
 .logo span{font-weight:800;font-size:17px;white-space:nowrap}.logo small{display:block;font-weight:600;font-size:12px;color:var(--gold-d)}
 .nav{display:flex;gap:2px;font-weight:600;font-size:15px}
@@ -80,18 +80,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 <main id="main">
 <style>
-.hero{padding-bottom:0;overflow:hidden;background:linear-gradient(180deg,#fff 0%,#fff 55%,var(--tint) 100%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:end}
-.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.08}
-.hero .txt{padding-bottom:clamp(40px,6vw,84px)}
-.tag{display:inline-flex;align-items:center;gap:8px;background:var(--tint);border:1px solid var(--line);color:var(--gold-d);font-weight:700;font-size:15px;border-radius:999px;padding:6px 14px;margin-bottom:18px}
+.hero{background:linear-gradient(180deg,#fff 0%,#fff 60%,var(--tint) 100%);text-align:center;padding-block:clamp(56px,9vw,120px)}
+.hero .txt{max-width:820px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,60px);line-height:1.08}
+.hero .lead{margin-inline:auto;max-width:60ch}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--tint);border:1px solid var(--line);color:var(--gold-d);font-weight:700;font-size:15px;border-radius:999px;padding:6px 14px;margin-bottom:20px}
 .tag img{width:20px;height:20px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.quote{margin:28px 0 0;font-weight:600;color:var(--soft);border-left:4px solid var(--gold);padding-left:14px}
-.pic svg{width:100%;height:auto;display:block}
-.twinkle{animation:tw 4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
-@keyframes tw{50%{transform:translateY(-6px)}}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.pic{max-width:420px;margin:0 auto;width:100%}.hero .txt{padding-bottom:4px}.cta .btn{flex:1 1 200px}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:26px}
+.quote{margin:36px auto 0;font-weight:600;color:var(--soft);max-width:40ch;padding-top:18px;border-top:3px solid var(--gold)}
+@media(max-width:600px){.hero{text-align:left}.hero .txt{align-items:flex-start}.cta{justify-content:stretch;width:100%}.cta .btn{flex:1 1 200px}.quote{margin-left:0}}
 </style>
 <section class="hero band" id="top">
   <div class="wrap">
@@ -101,41 +98,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
       <p class="lead">Voor een kind in het ziekenhuis, in een asielzoekerscentrum of in een moeilijke periode kan een klein gebaar een wereld van verschil maken. Wij maken Moed Pakketten vol troost en afleiding.</p>
       <div class="cta"><a class="btn btn-gold" href="#doneren">Help een kind nu</a><a class="btn btn-line" href="#pakket">Wat zit erin?</a></div>
       <p class="quote">"Een kind hoeft niet vergeten te worden om zich vergeten te voelen."</p>
-    </div>
-    <div class="pic">
-      <svg viewBox="0 0 480 400" role="img" aria-label="Een open cadeaupakket met een knuffelbeer, sokken en kleurpotloden, met de gouden ster van de stichting erboven">
-        <defs>
-          <linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2cf7a"/><stop offset="1" stop-color="#dba646"/></linearGradient>
-          <linearGradient id="flap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f8e2a8"/><stop offset="1" stop-color="#efcb73"/></linearGradient>
-          <radialGradient id="glow"><stop offset="0" stop-color="#fff1c4" stop-opacity=".9"/><stop offset="1" stop-color="#fff1c4" stop-opacity="0"/></radialGradient>
-        </defs>
-        <circle cx="250" cy="96" r="94" fill="url(#glow)"/>
-        <g class="twinkle"><image href="img/ster.png" x="188" y="12" width="124" height="124"/></g>
-        <circle cx="122" cy="74" r="5" fill="#e0b04c"/><circle cx="388" cy="118" r="6" fill="#e0b04c"/><circle cx="352" cy="46" r="4" fill="#e0b04c"/>
-        <ellipse cx="240" cy="390" rx="190" ry="12" fill="#c9a250" opacity=".18"/>
-        <g transform="translate(176 150)">
-          <circle cx="18" cy="18" r="20" fill="#b07a4f"/><circle cx="110" cy="18" r="20" fill="#b07a4f"/>
-          <circle cx="18" cy="18" r="10" fill="#e2b48b"/><circle cx="110" cy="18" r="10" fill="#e2b48b"/>
-          <ellipse cx="64" cy="62" rx="56" ry="52" fill="#c48b5c"/>
-          <ellipse cx="64" cy="80" rx="24" ry="18" fill="#ecc6a0"/>
-          <circle cx="44" cy="56" r="6" fill="#2a1d14"/><circle cx="84" cy="56" r="6" fill="#2a1d14"/>
-          <ellipse cx="64" cy="73" rx="8" ry="6" fill="#2a1d14"/>
-          <path d="M56 88q8 7 16 0" stroke="#2a1d14" stroke-width="3" fill="none" stroke-linecap="round"/>
-          <circle cx="30" cy="74" r="7" fill="#f0a3a3" opacity=".5"/><circle cx="98" cy="74" r="7" fill="#f0a3a3" opacity=".5"/>
-        </g>
-        <g transform="rotate(-14 330 200)">
-          <rect x="316" y="150" width="14" height="96" rx="2" fill="#5b9be6"/><path d="M316 150l7-18 7 18z" fill="#f3d6a8"/>
-          <rect x="334" y="160" width="14" height="86" rx="2" fill="#5cc08f"/><path d="M334 160l7-18 7 18z" fill="#f3d6a8"/>
-          <rect x="352" y="146" width="14" height="100" rx="2" fill="#f06f6f"/><path d="M352 146l7-18 7 18z" fill="#f3d6a8"/>
-        </g>
-        <path d="M110 170h40v70q0 26-26 26h-30q-18 0-18-16t18-18h16z" fill="#9b8ce0"/>
-        <path d="M110 170h40v16h-40z" fill="#fff" opacity=".7"/><circle cx="130" cy="210" r="5" fill="#fff" opacity=".6"/><circle cx="118" cy="232" r="5" fill="#fff" opacity=".6"/>
-        <path d="M70 240h340l-14 150H84z" fill="url(#box)"/>
-        <path d="M70 240h340v24H70z" fill="#d39f35"/>
-        <path d="M222 240h36l-2 150h-32z" fill="#fff"/>
-        <path d="M70 240l-34-46 140 10 46 36z" fill="url(#flap)"/><path d="M410 240l34-46-140 10-46 36z" fill="url(#flap)"/>
-        <g transform="rotate(8 330 300)"><rect x="290" y="282" width="92" height="58" rx="8" fill="#fff"/><image href="img/ster.png" x="322" y="287" width="28" height="28"/><rect x="304" y="324" width="64" height="4" rx="2" fill="#efe3c6"/></g>
-      </svg>
     </div>
   </div>
 </section>
