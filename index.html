@@ -3,368 +3,153 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stichting Gouden Ster</title>
-<meta name="claude:search" content="Website van een kleine stichting die geld inzamelt voor troostpakketten voor kinderen. Bezoekers lezen wat er in het pakket zit, voor wie het is, en doneren met bedragknoppen via betaalverzoeken. Lichte, vriendelijke site in wit en goud met een gouden ster als logo, een getekend cadeaupakket en secties voor vrijwilligers, contact en voorwaarden.">
-<meta name="description" content="Stichting Gouden Ster geeft kinderen in ziekenhuizen, azc's en moeilijke periodes een Moed Pakket: troost, afleiding en het gevoel dat iemand aan ze denkt. Doneer al vanaf €5.">
-<meta property="og:title" content="Stichting Gouden Ster – geef een kind een moment van moed">
-<meta property="og:description" content="Help ons Moed Pakketten te maken voor kinderen in ziekenhuizen en azc's. Eén compleet pakket kost €66,70.">
-<meta property="og:image" content="img/logo.png">
+<title>Stichting Gouden Ster – Een ster voor iedereen</title>
+<meta name="claude:search" content="Homepage van een Nederlandse stichting die Moedboxen maakt voor kinderen in ziekenhuizen, noodsituaties en kwetsbare omstandigheden. Bezoekers lezen wie de stichting is, wat de Moedbox is en hoe ze kunnen helpen met doneren, samenwerken of vrijwilligerswerk. Witte en gouden site met een grote gouden ster die meebeweegt tijdens het scrollen.">
+<meta name="description" content="Stichting Gouden Ster geeft kinderen in ziekenhuizen, noodsituaties en kwetsbare omstandigheden een Moedbox: een moment van hoop, steun en positiviteit. Doneer, word partner of vrijwilliger.">
+<link rel="canonical" href="https://www.stichtinggoudenster.nl/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="Stichting Gouden Ster">
+<meta property="og:title" content="Stichting Gouden Ster – Een ster voor iedereen">
+<meta property="og:description" content="Stichting Gouden Ster geeft kinderen in ziekenhuizen, noodsituaties en kwetsbare omstandigheden een Moedbox: een moment van hoop, steun en positiviteit. Doneer, word partner of vrijwilliger.">
+<meta property="og:url" content="https://www.stichtinggoudenster.nl/">
+<meta property="og:image" content="https://www.stichtinggoudenster.nl/img/logo.png">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<meta name="theme-color" content="#ffffff">
-<style>
-/* VOICE: vriendelijk, warm en eenvoudig; een goed doel, geen chique merk.
-   IDEA: het logo: een gouden ster met een hand die een cadeautje aanreikt.
-   PICTURE: de echte ster boven een getekend goudkleurig Moed Pakket met knuffel, sokken en potloden.
-   COLOUR+TYPE: vooral wit, zachte goudtint als tweede vlak, goud als accent, warme donkere tekst; Montserrat.
-   LAYOUT: lichte banden, inhoud tot 1140px, grote tikvlakken, menuknop op de telefoon. */
-@font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(fonts/montserrat-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:Montserrat;font-weight:600;font-display:swap;src:url(fonts/montserrat-latin-600-normal.woff2) format("woff2")}
-@font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(fonts/montserrat-latin-700-normal.woff2) format("woff2")}
-@font-face{font-family:Montserrat;font-weight:800;font-display:swap;src:url(fonts/montserrat-latin-800-normal.woff2) format("woff2")}
-:root{color-scheme:light;--bg:#ffffff;--tint:#fdf8ec;--ink:#2b2416;--soft:#5c5240;--gold:#e0b04c;--gold-l:#f6e3b4;--gold-d:#87610f;--line:#efe3c6;--focus:#1f5fbf}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.65 Montserrat,"Segoe UI",system-ui,-apple-system,sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0 0 .5em;font-weight:800}
-h2{font-size:clamp(26px,3.6vw,38px)}h3{font-size:19px;font-weight:700}
-p{margin:0 0 1em;max-width:64ch}a{color:var(--gold-d);text-underline-offset:3px}
-img{max-width:100%}
-.band{padding:clamp(44px,6vw,84px) max(5vw,18px)}.wrap{max-width:1140px;margin:0 auto}.tint{background:var(--tint)}
-.lead{font-size:clamp(17px,1.8vw,20px);color:var(--soft)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;transition:transform .15s,background-color .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-gold{background:var(--gold);color:var(--ink)}.btn-gold:hover{background:#d39f35}
-.btn-line{border-color:var(--gold);color:var(--ink);background:#fff}.btn-line:hover{background:var(--tint)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:50}.skip:focus{top:12px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/montserrat-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "Stichting Gouden Ster", "url": "https://www.stichtinggoudenster.nl/", "logo": "https://www.stichtinggoudenster.nl/img/logo.png", "slogan": "Een ster voor iedereen.", "email": "info@stichtinggoudenster.nl", "foundingDate": "2026", "address": {"@type": "PostalAddress", "addressLocality": "Alphen aan den Rijn", "addressCountry": "NL"}, "identifier": [{"@type": "PropertyValue", "propertyID": "KvK", "value": "42169769"}, {"@type": "PropertyValue", "propertyID": "RSIN", "value": "870020985"}], "founder": [{"@type": "Person", "name": "Twan Molenaar", "jobTitle": "Voorzitter"}, {"@type": "Person", "name": "Lucas Marshall", "jobTitle": "Secretaris"}]}</script>
 </head>
 <body>
+<div class="intro" id="intro" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="fill" d="M12 2.5l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 16.8 6.3 20l1.2-6.4L2.8 9.2l6.4-.8z" fill="#D4AF37"/><path d="M12 2.5l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 16.8 6.3 20l1.2-6.4L2.8 9.2l6.4-.8z" fill="none" stroke="#AA842B" stroke-width=".7" stroke-linejoin="round"/></svg></div>
 <a class="skip" href="#main">Naar de inhoud</a>
-
-<style>
-.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,18px);position:relative}
-.logo{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--ink);margin-right:auto;line-height:1.05}
-.logo img{width:44px;height:44px}
-.logo span{font-weight:800;font-size:17px;white-space:nowrap}.logo small{display:block;font-weight:600;font-size:12px;color:var(--gold-d)}
-.nav{display:flex;gap:2px;font-weight:600;font-size:15px}
-.nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:10px}
-.nav a:hover{background:var(--tint)}
-.menu{display:none;min-height:46px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:#fff;font:700 15px Montserrat,system-ui,sans-serif;color:var(--ink);cursor:pointer;align-items:center;gap:8px}
-.menu i{display:block;width:18px;height:2px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}
-@media(max-width:940px){
-  .menu{display:inline-flex}
-  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:8px max(5vw,18px) 16px;box-shadow:0 12px 24px rgba(43,36,22,.08)}
-  .nav.open{display:flex}
-  .nav a{padding:14px 12px;font-size:17px;border-bottom:1px solid var(--line);border-radius:0}
-  .nav a:last-child{border-bottom:0}
-  .top .btn{min-height:46px;padding:0 16px}
-}
-@media(max-width:420px){.logo img{width:36px;height:36px}.logo{gap:7px}.logo span{font-size:15px}.top .wrap{gap:8px}.top .btn-gold,.menu{padding:0 11px}}
-@media(max-width:350px){.menu{font-size:0;gap:0}}
-</style>
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#top"><img src="img/ster.png" alt="" width="44" height="44"><span>Gouden Ster<small>Stichting</small></span></a>
-    <nav class="nav" id="nav" aria-label="Hoofdmenu">
-      <a href="#pakket">Het Moed Pakket</a><a href="#voor-wie">Voor wie</a><a href="#impact">Impact</a><a href="#meedoen">Meedoen</a><a href="#contact">Contact</a>
-    </nav>
-    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>Menu</button>
-    <a class="btn btn-gold" href="#doneren">Doneer</a>
+<div class="star-bg" aria-hidden="true"><div class="s"><svg viewBox="-20 -20 240 240" aria-hidden="true" focusable="false">
+<defs>
+<radialGradient id="glow"><stop offset="0" stop-color="#F3E6BC" stop-opacity=".9"/><stop offset="1" stop-color="#F3E6BC" stop-opacity="0"/></radialGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E7B4"/><stop offset=".55" stop-color="#D4AF37"/><stop offset="1" stop-color="#C39B2E"/></linearGradient>
+<linearGradient id="gd" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9B648"/><stop offset=".6" stop-color="#AA842B"/><stop offset="1" stop-color="#8E6C20"/></linearGradient>
+</defs>
+<circle cx="100" cy="100" r="118" fill="url(#glow)"/>
+<path d="M100,100L100.00,4.00L123.51,67.64Z" fill="url(#gl)"/><path d="M100,100L123.51,67.64L191.30,70.33Z" fill="url(#gd)"/><path d="M100,100L191.30,70.33L138.04,112.36Z" fill="url(#gl)"/><path d="M100,100L138.04,112.36L156.43,177.67Z" fill="url(#gd)"/><path d="M100,100L156.43,177.67L100.00,140.00Z" fill="url(#gl)"/><path d="M100,100L100.00,140.00L43.57,177.67Z" fill="url(#gd)"/><path d="M100,100L43.57,177.67L61.96,112.36Z" fill="url(#gl)"/><path d="M100,100L61.96,112.36L8.70,70.33Z" fill="url(#gd)"/><path d="M100,100L8.70,70.33L76.49,67.64Z" fill="url(#gl)"/><path d="M100,100L76.49,67.64L100.00,4.00Z" fill="url(#gd)"/>
+<path d="M100.00,4.00L123.51,67.64L191.30,70.33L138.04,112.36L156.43,177.67L100.00,140.00L43.57,177.67L61.96,112.36L8.70,70.33L76.49,67.64Z" fill="none" stroke="#F8EFCF" stroke-width=".8" stroke-opacity=".8"/>
+</svg></div></div>
+<header class="hdr" id="hdr">
+  <div class="in">
+    <a class="brand" href="./"><img src="img/ster.png" alt="" width="46" height="46"><span><b>Gouden Ster</b><small>Stichting</small></span></a>
+    <nav class="nav" id="nav" aria-label="Hoofdmenu"><a href="./" aria-current="page">Home</a><a href="moedbox/">De Moedbox</a><a href="over-ons/">Over ons</a><a href="impact/">Onze impact</a><a href="samenwerken/">Samenwerken</a><a href="vrijwilliger-worden/">Vrijwilliger worden</a></nav>
+    <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>Menu</button>
+    <a class="btn btn-gold" href="doneren/">Doneren</a>
   </div>
 </header>
-
 <main id="main">
-<style>
-.hero{background:linear-gradient(180deg,#fff 0%,#fff 60%,var(--tint) 100%);text-align:center;padding-block:clamp(56px,9vw,120px)}
-.hero .txt{max-width:820px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
-.hero h1{font-size:clamp(34px,5.4vw,60px);line-height:1.08}
-.hero .lead{margin-inline:auto;max-width:60ch}
-.tag{display:inline-flex;align-items:center;gap:8px;background:var(--tint);border:1px solid var(--line);color:var(--gold-d);font-weight:700;font-size:15px;border-radius:999px;padding:6px 14px;margin-bottom:20px}
-.tag img{width:20px;height:20px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:26px}
-.quote{margin:36px auto 0;font-weight:600;color:var(--soft);max-width:40ch;padding-top:18px;border-top:3px solid var(--gold)}
-@media(max-width:600px){.hero{text-align:left}.hero .txt{align-items:flex-start}.cta{justify-content:stretch;width:100%}.cta .btn{flex:1 1 200px}.quote{margin-left:0}}
-</style>
-<section class="hero band" id="top">
-  <div class="wrap">
-    <div class="txt">
-      <span class="tag"><img src="img/ster.png" alt="">Hulp met een Gouden Randje</span>
-      <h1>Geef een kind een moment van moed</h1>
-      <p class="lead">Voor een kind in het ziekenhuis, in een asielzoekerscentrum of in een moeilijke periode kan een klein gebaar een wereld van verschil maken. Wij maken Moed Pakketten vol troost en afleiding.</p>
-      <div class="cta"><a class="btn btn-gold" href="#doneren">Help een kind nu</a><a class="btn btn-line" href="#pakket">Wat zit erin?</a></div>
-      <p class="quote">"Een kind hoeft niet vergeten te worden om zich vergeten te voelen."</p>
-    </div>
+
+<section class="clear" style="position:relative;z-index:1;min-height:min(100vh,920px);display:flex;align-items:center;padding:calc(var(--hdr) + 40px) var(--pad) 72px">
+  <div class="wrap" style="width:100%">
+    <img src="img/logo.png" alt="Stichting Gouden Ster – Hulp met een Gouden Randje" width="150" height="140" style="width:clamp(110px,12vw,150px);height:auto;margin-bottom:28px" data-r>
+    <h1 data-r="2" style="max-width:11ch">Een klein gebaar. <em class="serif">Een groot verschil.</em></h1>
+    <p class="lead" data-r="3" style="max-width:50ch">Ieder kind verdient een moment van hoop, steun en positiviteit. Met onze Moedboxen geven we kinderen die het moeilijk hebben iets om naar uit te kijken.</p>
+    <div class="btns" data-r="3" style="margin-top:30px"><a class="btn btn-ink" href="moedbox/">Ontdek de Moedbox <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-gold" href="doneren/">Steun onze stichting</a></div>
   </div>
 </section>
 
-<style>
-.pk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:clamp(24px,4vw,60px);align-items:start}
-.price{display:inline-block;background:var(--gold-l);border:2px solid var(--gold);border-radius:16px;padding:12px 20px;font-weight:700;margin:6px 0 14px}
-.price b{font-size:34px;display:block;line-height:1.1;white-space:nowrap;font-weight:800}
-.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.items li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;font-weight:700;display:flex;flex-direction:column;gap:6px}
-.items .ic{width:42px;height:42px;border-radius:12px;background:var(--tint);display:grid;place-items:center}
-.items svg{width:26px;height:26px}
-.items small{font-weight:500;color:var(--soft);font-size:14px;line-height:1.45}
-@media(max-width:860px){.pk{grid-template-columns:1fr}}
-@media(max-width:540px){.items{grid-template-columns:repeat(2,minmax(0,1fr))}.items li{padding:14px}.items li:last-child{grid-column:1/-1}}
-</style>
-<section class="band tint" id="pakket">
-  <div class="wrap pk">
-    <div>
-      <h2>Wat zit er in een Moed Pakket?</h2>
-      <p>Een Moed Pakket is een zorgvuldig samengesteld pakket met troost, afleiding en aandacht voor een kind dat het zwaar heeft. Elk pakket krijgt een persoonlijke moedkaart, zodat het kind weet dat er iemand aan hem of haar denkt.</p>
-      <div class="price">Eén compleet pakket<b>€66,70</b></div>
-      <p style="color:var(--soft);font-size:15px">Dit bedrag dekt inkoop, verpakking, opslag, transport en organisatiekosten.</p>
-      <a class="btn btn-gold" href="https://tikkie.me/pay/Stichti7823/nAbMg3TpSYDmmoRSc5b1b" rel="noopener">Sponsor een heel pakket</a>
-    </div>
-    <ul class="items" id="items"></ul>
+<section class="band warm"><div class="wrap split wide-l mid">
+  <div>
+    <p class="eyebrow">Wie wij zijn</p>
+    <h2 data-r>Stichting Gouden Ster staat naast kinderen die <em class="serif">extra steun</em> kunnen gebruiken.</h2>
   </div>
-</section>
+  <div data-r="2">
+    <p>Een kind in het ziekenhuis, in een noodopvang of in een moeilijke periode heeft soms maar één ding nodig: het gevoel dat iemand aan hem denkt. Daarom maken wij de Moedbox, een zorgvuldig samengesteld pakket vol troost, afleiding en aandacht.</p>
+    <p class="muted">We zijn in 2026 opgericht in Alphen aan den Rijn. We zijn jong, ambitieus en open over wat we doen.</p>
+    <a class="link" href="over-ons/">Lees ons verhaal <span aria-hidden="true">→</span></a>
+  </div>
+</div></section>
 
-<style>
-.groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
-.group{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:18px;padding:24px}
-.group .ic{width:50px;height:50px;border-radius:14px;background:var(--tint);display:grid;place-items:center;margin-bottom:14px}
-.group p{font-size:16px;color:var(--soft);margin:0}
-@media(max-width:860px){.groups{grid-template-columns:1fr}}
-</style>
-<section class="band" id="voor-wie">
-  <div class="wrap">
-    <h2>Voor wie zijn de pakketten?</h2>
-    <p class="lead">Elk pakket wordt afgestemd op de plek waar het kind is.</p>
-    <div class="groups">
-      <article class="group"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z" fill="#c8922a"/></svg></div><h3>Kinderen in het ziekenhuis</h3><p>Voor kinderen die lang moeten blijven. Hygiënisch verpakt, met onder meer een zachte knuffel, warme sokken en spelletjes voor in bed.</p></article>
-      <article class="group"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 8h-3v9h-4v-6h-4v6H6v-9H3z" fill="#c8922a"/></svg></div><h3>Kinderen in een azc of opvang</h3><p>Met onderdelen die geen taal nodig hebben, zoals een kleurboek, zoekboek en stickers, cultureel afgestemd op de kinderen.</p></article>
-      <article class="group"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z" fill="#c8922a"/></svg></div><h3>Kinderen in een moeilijke periode</h3><p>Maatwerk voor bijvoorbeeld jeugdzorg of opvang. Werkt u met kinderen? <a href="#contact">Vraag een pakket op maat aan.</a></p></article>
-    </div>
+<section class="band clear"><div class="wrap">
+  <div class="split mid" style="margin-bottom:44px">
+    <div><p class="eyebrow">De Moedbox</p><h2 data-r>Een doos vol moed, met een persoonlijke boodschap.</h2></div>
+    <div data-r="2"><p class="lead">Elke Moedbox is afgestemd op de plek waar het kind is. Van ziekenhuisbed tot noodopvang.</p><a class="btn btn-ink" href="moedbox/">Ontdek de Moedbox <span class="arr" aria-hidden="true">→</span></a></div>
   </div>
-</section>
+  <ul class="box-items" data-r><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="6" r="2.6"/><circle cx="17" cy="6" r="2.6"/><circle cx="12" cy="13" r="7"/><circle cx="9.6" cy="11.6" r=".6" fill="currentColor"/><circle cx="14.4" cy="11.6" r=".6" fill="currentColor"/><path d="M10.4 15.4q1.6 1.3 3.2 0"/></svg></span><b>Een knuffel</b><span>Iets zachts om vast te houden, juist op momenten dat het spannend is.</span></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l3-1 11-11-2-2L5 17z"/><path d="M14 6l2 2"/><path d="M4 20h16"/></svg></span><b>Kleurmateriaal</b><span>Kleurplaten en potloden om even helemaal in op te gaan.</span></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/><path d="M8 10.5h5M10.5 8v5"/></svg></span><b>Een zoek-en-vindboek</b><span>Zoeken, ontdekken en verdwalen in een boek vol plaatjes.</span></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M8 13.5q4 3 8 0"/><circle cx="9.3" cy="9.8" r=".6" fill="currentColor"/><circle cx="14.7" cy="9.8" r=".6" fill="currentColor"/></svg></span><b>Een stressbal</b><span>Knijpen, loslaten en weer opnieuw.</span></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15c3-4 6-4 8 0s5 4 8 0"/><path d="M4 10c3-4 6-4 8 0s5 4 8 0"/></svg></span><b>Ontspannende artikelen</b><span>Bijvoorbeeld iets om mee te friemelen, warme sokken of een minideken.</span></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M12 8.2l1.2 2.5 2.7.3-2 1.8.6 2.7-2.5-1.4-2.5 1.4.6-2.7-2-1.8 2.7-.3z"/></svg></span><b>Een persoonlijke Moedkaart</b><span>Een kaart met een persoonlijke boodschap.</span></li></ul>
+</div></section>
 
-<style>
-.imp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px)}
-.goals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.goal{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
-.goal b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.1;color:var(--gold-d);font-weight:800}
-.goal span{font-size:15px;color:var(--soft)}
-.tl{list-style:none;margin:20px 0 0;padding:0;border-left:3px solid var(--gold)}
-.tl li{padding:0 0 18px 20px;position:relative}
-.tl li::before{content:"";position:absolute;left:-10px;top:5px;width:17px;height:17px;border-radius:50%;background:#fff;border:4px solid var(--gold)}
-.tl b{display:block}
-@media(max-width:860px){.imp{grid-template-columns:1fr}}
-</style>
-<section class="band tint" id="impact">
-  <div class="wrap imp">
-    <div>
-      <h2>Waar we staan, en waar we heen willen</h2>
-      <p>Stichting Gouden Ster is in 2026 opgericht en staat nog aan het begin. Daarom zijn we eerlijk: dit zijn onze doelen, nog geen resultaten. Zodra de eerste pakketten zijn uitgedeeld, delen we hier de echte cijfers, uitgaven en verhalen.</p>
-      <ol class="tl">
-        <li><b>2026</b>Oprichting van de stichting.</li>
-        <li><b>2027</b>Eerste donateurs, eerste Moed Pakketten samengesteld en de eerste samenwerking met maatschappelijke partners.</li>
-      </ol>
-    </div>
-    <div>
-      <h3>Onze doelen voor 2027</h3>
-      <div class="goals">
-        <div class="goal"><b>250</b><span>Moed Pakketten per maand</span></div>
-        <div class="goal"><b>250</b><span>kinderen per maand bereiken</span></div>
-        <div class="goal"><b>15</b><span>partners</span></div>
-        <div class="goal"><b>250</b><span>actieve donateurs</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="band solid"><div class="wrap split">
+  <div><p class="eyebrow">Voor wie</p><h2 data-r>Voor ieder kind dat het even zwaar heeft.</h2><p class="lead" data-r="2">We richten ons op vier groepen kinderen. Voor elk van hen stemmen we de Moedbox af.</p></div>
+  <ul class="rows" data-r="2" style="--c:2"><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z"/></svg></span><h3>Kinderen in ziekenhuizen</h3><p>Voor kinderen die lang moeten blijven of een zware behandeling hebben. De Moedbox is dan hygiënisch verpakt.</p></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><h3>Kinderen in noodsituaties</h3><p>Bijvoorbeeld kinderen in een azc of noodopvang, die veel achter zich moesten laten. Met onderdelen die geen taal nodig hebben.</p></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><h3>Kinderen met mentale problemen</h3><p>Kinderen die het in hun hoofd zwaar hebben. Een moment van rust en aandacht kan dan veel betekenen.</p></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13c2 0 3-2 5-2h4a2 2 0 0 1 0 4h-3"/><path d="M4 19h9l6-4a1.6 1.6 0 0 0-2-2.5L13 15"/><circle cx="16" cy="6" r="2.4"/></svg></span><h3>Kinderen in kwetsbare omstandigheden</h3><p>Kinderen in de jeugdzorg, opvang of een moeilijke thuissituatie. We maken graag een Moedbox op maat.</p></li></ul>
+</div></section>
+<style>.split .rows li{grid-template-columns:64px minmax(0,1fr)}.split .rows li p{grid-column:2}@media(max-width:760px){.split .rows li{grid-template-columns:52px minmax(0,1fr)}}</style>
 
-<style>
-.amts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0}
-.amt{display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-height:140px;padding:18px;border-radius:18px;background:#fff;color:var(--ink);text-decoration:none;border:2px solid var(--line);transition:transform .15s,border-color .15s}
-.amt:hover{transform:translateY(-3px);border-color:var(--gold)}
-.amt b{font-size:28px;line-height:1.1;white-space:nowrap;font-weight:800}
-.amt span{font-size:14px;color:var(--soft);line-height:1.45}
-.amt i{font-style:normal;font-weight:700;font-size:15px;color:var(--gold-d)}
-.amt.star{background:var(--gold-l);border-color:var(--gold)}.amt.star i,.amt.star span{color:var(--ink)}
-.pay{display:flex;gap:8px 22px;flex-wrap:wrap;font-size:15px;color:var(--soft);font-weight:600}
-.pay span::before{content:"✓ ";color:var(--gold-d);font-weight:800}
-.month{margin-top:26px;background:var(--tint);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
-.month p{margin:0;color:var(--soft)}
-@media(max-width:860px){.amts{grid-template-columns:repeat(2,minmax(0,1fr))}.month{grid-template-columns:1fr}.month .btn{width:100%}}
-@media(max-width:360px){.amts{grid-template-columns:1fr}.amt{min-height:0}}
-</style>
-<section class="band" id="doneren" style="border-top:1px solid var(--line)">
-  <div class="wrap">
-    <h2>Doneer en geef moed</h2>
-    <p class="lead">Kies een bedrag. Je betaalt veilig met iDEAL | Wero via een Tikkie-betaalverzoek van ABN AMRO, aan de geverifieerde rekening van Stichting Gouden Ster.</p>
-    <div class="amts" id="amts"></div>
-    <div class="pay"><span>Betalen met iDEAL | Wero</span><span>Geverifieerde ontvanger</span><span>Geen transactiekosten voor jou</span></div>
-    <div class="month">
-      <p><b style="color:var(--ink)">Liever maandelijks geven?</b> Vaste donateurs zijn de basis van ons werk, want daarmee kunnen we vooruit plannen. Al €5 per maand is €60 per jaar. Mail ons op info@stichtinggoudenster.nl, dan regelen we het samen.</p>
-      <a class="btn btn-gold" href="mailto:info@stichtinggoudenster.nl?subject=Maandelijks%20doneren">Maandelijks doneren</a>
-    </div>
-    <p style="margin-top:22px;font-size:15px;color:var(--soft)">Waar gaat je geld naartoe? Naar de inkoop van producten, het inpakken en vervoeren van pakketten, het bereiken van nieuwe kinderen en het opbouwen van samenwerkingen. Lees ook onze <a href="#voorwaarden">donatievoorwaarden</a>.</p>
-  </div>
-</section>
+<section class="band clear"><div class="wrap">
+  <p class="eyebrow">Hoe het werkt</p>
+  <h2 data-r style="max-width:18ch;margin-bottom:56px">Van jouw steun naar een moment van moed.</h2>
+  <ol class="steps" data-r="2">
+    <li><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 16.8 6.3 20l1.2-6.4L2.8 9.2l6.4-.8z" fill="#D4AF37"/></svg></span><h3>Jij steunt</h3><p>Met een donatie, als partner of als vrijwilliger. Elke vorm van hulp telt.</p></li>
+    <li><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 16.8 6.3 20l1.2-6.4L2.8 9.2l6.4-.8z" fill="#D4AF37"/></svg></span><h3>Wij stellen samen</h3><p>We kopen in, controleren alles en pakken iedere Moedbox met zorg in. Met een persoonlijke Moedkaart erbij.</p></li>
+    <li><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 16.8 6.3 20l1.2-6.4L2.8 9.2l6.4-.8z" fill="#D4AF37"/></svg></span><h3>Een kind krijgt moed</h3><p>Samen met organisaties die met kinderen werken, zoals ziekenhuizen en opvanglocaties, komt de Moedbox bij het kind.</p></li>
+  </ol>
+</div></section>
 
-<style>
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;align-items:flex-start}
-.box ul{padding-left:20px;margin:0 0 18px}.box li{margin-bottom:6px}
-.mail{display:block;font-size:15px;color:var(--soft);margin-top:10px;overflow-wrap:anywhere}
-@media(max-width:860px){.two{grid-template-columns:1fr}}
-@media(max-width:520px){.box .btn{width:100%}}
-</style>
-<section class="band tint" id="meedoen">
-  <div class="wrap">
-    <h2>Geen geld, wel tijd of een bedrijf?</h2>
-    <p class="lead">Er zijn meer manieren om een kind moed te geven.</p>
-    <div class="two">
-      <div class="box" id="vrijwilligers">
-        <h3>Word vrijwilliger</h3>
-        <p>Ervaring is niet nodig. Betrokkenheid, betrouwbaarheid en initiatief wel. Ook als je maar af en toe een paar uur hebt, ben je welkom. Je kunt helpen met:</p>
-        <ul>
-          <li>Moed Pakketten samenstellen: materialen verzamelen, controleren en inpakken</li>
-          <li>Collectes en inzamelacties, ook in je buurt, op school of bij je club</li>
-          <li>Evenementen en sponsoracties organiseren</li>
-          <li>Transport en logistiek: ophalen, sorteren en bezorgen</li>
-        </ul>
-        <a class="btn btn-gold" href="mailto:samenwerking@stichtinggoudenster.nl?subject=Vraag%20over%20vrijwilligerswerk">Meld je aan</a>
-        <span class="mail">samenwerking@stichtinggoudenster.nl</span>
-      </div>
-      <div class="box">
-        <h3>Samenwerken als bedrijf of organisatie</h3>
-        <p>Bedrijven en maatschappelijke partners kunnen helpen met producten, diensten of financiële steun. Werkt u in een ziekenhuis, azc, jeugdzorg of opvang? Dan stemmen we graag een pakket op maat met u af.</p>
-        <a class="btn btn-line" href="mailto:samenwerking@stichtinggoudenster.nl?subject=Samenwerking">Neem contact op</a>
-        <span class="mail">samenwerking@stichtinggoudenster.nl</span>
-      </div>
+<section class="band warm"><div class="wrap split">
+  <div>
+    <p class="eyebrow">Onze impact</p>
+    <h2 data-r>Eerlijk over waar we staan.</h2>
+    <p data-r="2">We staan aan het begin. Daarom maken we altijd onderscheid tussen wat we al hebben bereikt en wat we willen bereiken. Hier verschijnen onze resultaten zodra de eerste Moedboxen zijn uitgedeeld.</p>
+    <a class="link" href="impact/">Bekijk onze impact <span aria-hidden="true">→</span></a>
+  </div>
+  <div data-r="2">
+    <span class="tagline">Ambitie voor 2027</span>
+    <div class="stats">
+      <div class="stat"><b data-count="250">250</b><span>Moedboxen per maand</span></div>
+      <div class="stat"><b data-count="250">250</b><span>kinderen per maand bereiken</span></div>
+      <div class="stat"><b data-count="15">15</b><span>partners</span></div>
+      <div class="stat"><b data-count="250">250</b><span>actieve donateurs</span></div>
     </div>
   </div>
-</section>
+</div></section>
 
-<style>
-.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px)}
-.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px;margin:0}
-.facts dt{font-weight:700}.facts dd{margin:0;overflow-wrap:anywhere}
-@media(max-width:860px){.ct{grid-template-columns:1fr}}
-@media(max-width:420px){.facts{grid-template-columns:1fr;gap:2px}.facts dd{margin-bottom:10px}}
-</style>
-<section class="band" id="contact">
-  <div class="wrap ct">
-    <div>
-      <h2>Over ons</h2>
-      <p>Stichting Gouden Ster is opgericht vanuit de overtuiging dat ieder kind gezien verdient te worden. We willen kinderen een moment van moed geven wanneer ze extra steun, afleiding of een glimlach nodig hebben.</p>
-      <p>We zijn transparant over wat we doen: we delen regelmatig updates over onze activiteiten, uitgaven en het aantal uitgedeelde pakketten.</p>
-    </div>
-    <div>
-      <h2>Contact</h2>
-      <dl class="facts">
-        <dt>E-mail</dt><dd><a href="mailto:info@stichtinggoudenster.nl">info@stichtinggoudenster.nl</a></dd>
-        <dt>Samenwerking</dt><dd><a href="mailto:samenwerking@stichtinggoudenster.nl">samenwerking@stichtinggoudenster.nl</a></dd>
-        <dt>Vestiging</dt><dd>Alphen aan den Rijn</dd>
-        <dt>KvK</dt><dd>42169769</dd>
-        <dt>RSIN</dt><dd>870020985</dd>
-      </dl>
-    </div>
+<section class="clear" style="position:relative;z-index:1"><div class="split mid" style="max-width:none;gap:0">
+  <div class="champ" style="padding:clamp(64px,9vw,120px) var(--pad);height:100%">
+    <div style="max-width:560px;margin-left:auto"><p class="eyebrow">Samenwerkingen</p><h2 data-r>Word een van onze eerste partners.</h2><p data-r="2">We zoeken bedrijven, ziekenhuizen, fondsen, sportclubs en winkels die met ons willen bouwen. Met geld, producten, distributie of kennis.</p><a class="btn btn-ink" href="samenwerken/">Ontdek de mogelijkheden <span class="arr" aria-hidden="true">→</span></a></div>
   </div>
-</section>
+  <div style="padding:clamp(48px,7vw,100px) var(--pad);background:rgba(255,255,255,.78)">
+    <ul class="rows" style="max-width:560px">
+      <li style="grid-template-columns:56px minmax(0,1fr)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M14.5 8.8a3.6 3.6 0 1 0 0 6.4M8 11h5M8 13.2h5"/></svg></span><p><b style="color:var(--ink)">Financiële steun</b><br>Voor de inkoop en het samenstellen van Moedboxen.</p></li>
+      <li style="grid-template-columns:56px minmax(0,1fr)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg></span><p><b style="color:var(--ink)">Producten en materiaal</b><br>Knuffels, boeken, kleurspullen en meer.</p></li>
+      <li style="grid-template-columns:56px minmax(0,1fr)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg></span><p><b style="color:var(--ink)">Distributie</b><br>Zodat de Moedbox het kind bereikt.</p></li>
+    </ul>
+  </div>
+</div></section>
 
-<style>
-.legal details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
-.legal summary{cursor:pointer;padding:16px 20px;font-weight:700;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
-.legal summary::-webkit-details-marker{display:none}
-.legal summary::after{content:"+";font-size:24px;font-weight:600;color:var(--gold-d);line-height:1}
-.legal details[open] summary::after{content:"−"}
-.legal .in{padding:0 20px 18px;font-size:16px;color:var(--soft)}
-.legal .in ul{padding-left:20px;margin:0}.legal .in li{margin-bottom:6px}
-</style>
-<section class="band tint legal" id="verantwoording">
-  <div class="wrap">
-    <h2>Verantwoording</h2>
-    <details id="privacy"><summary>Privacyverklaring</summary><div class="in">
-      <ul>
-        <li>We verwerken alleen gegevens die nodig zijn voor ons werk, zoals naam, contactgegevens, bankrekeningnummer en donatiegegevens, en wat je zelf aan ons doorgeeft.</li>
-        <li>We gebruiken ze om donaties te verwerken, vrijwilligerswerk te organiseren, nieuwsbrieven te sturen en contact te houden met donateurs, vrijwilligers en partners.</li>
-        <li>We bewaren gegevens niet langer dan nodig, tenzij de wet een langere termijn voorschrijft.</li>
-        <li>Je mag je gegevens inzien, laten aanpassen of verwijderen, bezwaar maken, de verwerking laten beperken en je gegevens laten overdragen. Een klacht kun je indienen bij de Autoriteit Persoonsgegevens.</li>
-        <li>Deze website gebruikt geen cookies en geen trackers.</li>
-        <li>Vragen? Mail info@stichtinggoudenster.nl.</li>
-      </ul>
-    </div></details>
-    <details id="voorwaarden"><summary>Donatievoorwaarden</summary><div class="in">
-      <ul>
-        <li>Donaties lopen via erkende betaaldienstverleners (Tikkie van ABN AMRO). Wij slaan geen volledige betaalgegevens op.</li>
-        <li>Donaties zijn vrijwillig en worden in principe niet terugbetaald. Bij een aantoonbare fout, dubbele betaling of technische storing kunnen we het bedrag geheel of gedeeltelijk terugstorten.</li>
-        <li>Een maandelijkse donatie kun je altijd stoppen met een mailtje naar info@stichtinggoudenster.nl. Al betaalde bedragen worden meestal niet terugbetaald.</li>
-      </ul>
-    </div></details>
-    <details id="klachten"><summary>Klachtenprocedure</summary><div class="in">
-      <ul>
-        <li>Stuur je klacht naar lucas@stichtinggoudenster.nl met je naam, contactgegevens, een omschrijving, de datum en eventuele bewijsstukken.</li>
-        <li>Je krijgt zo snel mogelijk een ontvangstbevestiging. Het bestuur onderzoekt de klacht en geeft een onderbouwde reactie, als het kan binnen 14 dagen.</li>
-        <li>Klachten behandelen we vertrouwelijk. Ben je het niet eens met de reactie, laat het ons weten, dan kijken we er opnieuw naar.</li>
-      </ul>
-    </div></details>
-  </div>
-</section>
+<section class="band solid" id="meedoen"><div class="wrap">
+  <p class="eyebrow">Doe mee</p>
+  <h2 data-r style="max-width:16ch">Maak onderdeel uit van onze missie</h2>
+  <ul class="ways" data-r="2"><li><span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M14.5 8.8a3.6 3.6 0 1 0 0 6.4M8 11h5M8 13.2h5"/></svg></span></span><h3>Doneren</h3><p>Eenmalig of maandelijks. Al vanaf €5 draag je bij aan Moedboxen voor kinderen.</p><a class="link" href="doneren/">Steun onze stichting <span aria-hidden="true">→</span></a></li><li><span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V5.5a1.5 1.5 0 0 1 3 0V10M10 9.5V4a1.5 1.5 0 0 1 3 0v6M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9a1.5 1.5 0 0 1 3 0v5a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L3.5 14a1.5 1.5 0 0 1 2.5-1.7L7 14"/></svg></span></span><h3>Samenwerken</h3><p>Als bedrijf, ziekenhuis, fonds, club of winkel. Met geld, producten, distributie of kennis.</p><a class="link" href="samenwerken/">Word partner <span aria-hidden="true">→</span></a></li><li><span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20a6 6 0 0 1 12 0M14.5 15a4.5 4.5 0 0 1 6.5 4"/></svg></span></span><h3>Vrijwilliger worden</h3><p>Inpakken, inzamelen, collecteren of helpen bij evenementen. Ervaring is niet nodig.</p><a class="link" href="vrijwilliger-worden/">Ik wil vrijwilliger worden <span aria-hidden="true">→</span></a></li></ul>
+</div></section>
+<style>.ways{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}.ways li{padding:30px 28px 30px 0;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px}.ways li+li{padding-left:28px}.ways li:last-child{border-right:0}.ways .ic{margin-bottom:14px}.ways p{color:var(--soft);font-size:16px;flex:1}@media(max-width:820px){.ways{grid-template-columns:1fr}.ways li,.ways li+li{padding:26px 0;border-right:0;border-bottom:1px solid var(--line)}}</style>
+<div class="divider" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 16.8 6.3 20l1.2-6.4L2.8 9.2l6.4-.8z" fill="#D4AF37"/></svg></div>
+<section class="closing clear"><div class="wrap">
+  <h2 data-r>Een ster voor iedereen.</h2>
+  <p class="lead" data-r="2">Ieder kind verdient een moment van hoop. Help ons om dat moment te geven.</p>
+  <div class="btns" data-r="3"><a class="btn btn-gold" href="doneren/">Steun onze stichting <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-line" href="moedbox/">Ontdek de Moedbox</a></div>
+</div></section>
+
 </main>
-
-<style>
-.foot{background:#fff;border-top:4px solid var(--gold);font-size:15px;color:var(--soft);padding:32px max(5vw,18px)}
-.foot .wrap{display:flex;gap:18px 32px;flex-wrap:wrap;justify-content:space-between;align-items:center}
-.foot img{width:150px;height:auto;display:block}
-.foot .meta{display:flex;flex-direction:column;gap:6px;align-items:flex-end;text-align:right}
-.foot a{color:var(--ink);display:inline-block;padding:11px 2px}
-@media(max-width:600px){.foot .wrap{flex-direction:column;align-items:flex-start}.foot .meta{align-items:flex-start;text-align:left}}
-</style>
-<footer class="foot">
-  <div class="wrap">
-    <img src="img/logo.png" alt="Stichting Gouden Ster – Hulp met een Gouden Randje" width="150" height="140">
-    <div class="meta">
-      <span><a href="#privacy">Privacy</a> · <a href="#voorwaarden">Donatievoorwaarden</a> · <a href="#klachten">Klachten</a></span>
-      <span>© <span id="yr">2026</span> Stichting Gouden Ster · KvK 42169769 · RSIN 870020985</span>
+<footer class="ftr">
+  <div class="grid">
+    <div>
+      <img class="logo" src="img/logo.png" alt="Stichting Gouden Ster – Hulp met een Gouden Randje" width="170" height="159" loading="lazy">
+      <p class="slogan">Een ster voor iedereen.</p>
+      <a class="btn btn-gold" href="doneren/">Steun onze stichting</a>
     </div>
+    <div><h3>Ontdek</h3><ul><li><a href="moedbox/">De Moedbox</a></li><li><a href="over-ons/">Over ons</a></li><li><a href="impact/">Onze impact</a></li><li><a href="samenwerken/">Samenwerken</a></li><li><a href="vrijwilliger-worden/">Vrijwilliger worden</a></li><li><a href="doneren/">Doneren</a></li></ul></div>
+    <div><h3>Contact</h3><ul><li><a href="mailto:info@stichtinggoudenster.nl">info@stichtinggoudenster.nl</a></li><li><a href="mailto:samenwerking@stichtinggoudenster.nl">samenwerking@stichtinggoudenster.nl</a></li></ul><p class="muted" style="margin-top:10px">Alphen aan den Rijn</p></div>
+    <div><h3>Verantwoording</h3><ul><li><a href="privacyverklaring/">Privacyverklaring</a></li><li><a href="donatievoorwaarden/">Donatievoorwaarden</a></li><li><a href="klachtenprocedure/">Klachtenprocedure</a></li></ul></div>
   </div>
+  <div class="base"><span>© <span id="yr">2026</span> Stichting Gouden Ster</span><span>KvK 42169769 · RSIN 870020985 · Deze website gebruikt geen cookies</span></div>
 </footer>
-
-<script>
-{
-  const items=[
-    ['Knuffel','Iets zachts om vast te houden','M12 4a3 3 0 0 0-3 3 3 3 0 1 0-3 3 6 6 0 1 0 12 0 3 3 0 1 0-3-3 3 3 0 0 0-3-3z'],
-    ['Kleurboek en potloden','Even ergens anders zijn','M4 4h12l4 4v12H4zM8 9h8M8 13h8M8 17h5'],
-    ['Zoekboek','Zoeken zonder woorden','M10 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12zm5 11l5 5'],
-    ['Stressbal','Voor spannende momenten','M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18z'],
-    ['Squishy','Knijpen, loslaten, lachen','M6 9q6-8 12 0 4 8-6 11Q2 17 6 9z'],
-    ['Warme sokken','Warme voeten, warm gevoel','M8 3h7v10q0 8-7 8H6a3 3 0 0 1 0-6h2z'],
-    ['Stickers','Kleur op de dag','M5 5h14v9l-5 5H5zM14 19v-5h5'],
-    ['Minideken','Om in weg te kruipen','M4 6h16v12H4zM4 10h16M4 14h16'],
-    ['Moedkaart','Persoonlijk geschreven','M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z']
-  ];
-  document.getElementById('items').innerHTML=items.map(([n,d,p])=>`<li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}" fill="#e0b04c" fill-opacity=".3" stroke="#a87a1c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></span>${n}<small>${d}</small></li>`).join('');
-
-  const T='https://tikkie.me/pay/Stichti7823/';
-  const amts=[
-    ['€5','Helpt mee aan kleurboeken, stickers en moedkaarten','u4HtUAKxYofCmom11FrAYB'],
-    ['€10','Betaalt meerdere onderdelen van een pakket','hi59KDygEDJDmjHpjnKQiN'],
-    ['€25','Maakt een groot deel van een pakket mogelijk','sz7gCqP7v6yyCw5EyxDMMw'],
-    ['€50','Bijna een compleet pakket','tBVSYUcP6xVcQHW37wXrm8'],
-    ['€66,70','Eén compleet Moed Pakket voor één kind','nAbMg3TpSYDmmoRSc5b1b','star'],
-    ['€100','Een pakket én een begin aan het volgende','rbHzNfcBE6vBHeacNuscKv'],
-    ['Eigen bedrag','Iedere bijdrage maakt verschil','gBe5bdafXnq56cTjtQLdXi']
-  ];
-  document.getElementById('amts').innerHTML=amts.map(([a,d,id,cl])=>`<a class="amt ${cl||''}" href="${T}${id}" rel="noopener" aria-label="Doneer ${a}: ${d}"><b>${a}</b><span>${d}</span><i aria-hidden="true">Doneer →</i></a>`).join('')
-    +`<a class="amt" href="#vrijwilligers"><b>Tijd</b><span>Geen geld? Help als vrijwilliger</span><i aria-hidden="true">Meedoen →</i></a>`;
-
-  const btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
-  const close=()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false')};
-  btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(o))});
-  nav.addEventListener('click',e=>{if(e.target.closest('a'))close()});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){close();btn.focus()}});
-
-  document.getElementById('yr').textContent=new Date().getFullYear();
-}
-</script>
+<div class="sticky" id="sticky"><a class="btn btn-gold" href="doneren/">Steun onze stichting</a></div>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
